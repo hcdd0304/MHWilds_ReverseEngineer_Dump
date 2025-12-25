@@ -1,0 +1,806 @@
+{
+  "header": {
+    "jcnsVer": 29,
+    "id": "b'jcns'",
+    "ukn1": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x000\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00@\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x0f\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00P\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "boneHdrOff": 208,
+    "afterOffset": 208,
+    "fileSize": 4160,
+    "ukn2": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "offset1": 4160,
+    "constraintOptionTableOffset": 3968,
+    "boneCount": 0,
+    "afterCount": 20,
+    "constraintOptionCount": 8,
+    "ukn3": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x00\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+  },
+  "boneHeader": {
+    "boneHdrs": []
+  },
+  "afterHeaders": {
+    "boneData": [
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "L_Cloth_00_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "L_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -60.0,
+              "outputCurrent": 0.0,
+              "outputMax": 60.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "L_Cloth_01_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "L_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -100.0,
+              "outputCurrent": 0.0,
+              "outputMax": 100.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "L_Cloth_02_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "L_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -160.0,
+              "outputCurrent": 0.0,
+              "outputMax": 160.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "L_Cloth_03_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "L_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -170.0,
+              "outputCurrent": 0.0,
+              "outputMax": 170.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "L_Cloth_04_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "L_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -180.0,
+              "outputCurrent": 0.0,
+              "outputMax": 180.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "L_Cloth_08_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "L_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -170.0,
+              "outputCurrent": 0.0,
+              "outputMax": 170.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "L_Cloth_08_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 2,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "L_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": 140.0,
+              "outputCurrent": 0.0,
+              "outputMax": -140.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "L_Cloth_08_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 1,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "L_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 1,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -140.0,
+              "outputCurrent": 0.0,
+              "outputMax": 140.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "R_Cloth_00_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "R_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -60.0,
+              "outputCurrent": 0.0,
+              "outputMax": 60.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "R_Cloth_01_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "R_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -160.0,
+              "outputCurrent": 0.0,
+              "outputMax": 160.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "R_Cloth_02_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "R_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -180.0,
+              "outputCurrent": 0.0,
+              "outputMax": 180.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "R_Cloth_03_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "R_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -180.0,
+              "outputCurrent": 0.0,
+              "outputMax": 180.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "R_Cloth_04_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 0,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "R_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 0,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -170.0,
+              "outputCurrent": 0.0,
+              "outputMax": 170.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "drivenKey": {
+          "beforeBoneHdrOff": 0,
+          "driverJointOff": 1808,
+          "drivenJointName": {
+            "offset": 3720,
+            "value": "R_Cloth_04_OFFSET"
+          },
+          "unkn64": 0,
+          "hash": 3302225554,
+          "ukn": 0,
+          "beforeHdrCount": 0,
+          "driverJointCount": 1,
+          "unk1": 1,
+          "applyDestination": 1,
+          "unk2": 0,
+          "applyAxis": 1,
+          "ukn3": "b'\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+          "ukn_float": 1.0,
+          "ukn4": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        },
+        "beforeBoneHdrs": null,
+        "driverJointHeaders": [
+          {
+            "driverBoneName": {
+              "zero": 0,
+              "offset": 1880,
+              "value": "R_Thigh"
+            },
+            "data": {
+              "boneHash": 71627664,
+              "skip4": "b'\\x00\\x00\\x00\\x00'",
+              "A": 3,
+              "B": 3,
+              "sourceAxis": 1,
+              "D": 1,
+              "unknint": 0,
+              "inputMin": -180.0,
+              "inputCurrent": 0.0,
+              "inputMax": 180.0,
+              "outputMin": -120.0,
+              "outputCurrent": 0.0,
+              "outputMax": 120.0,
+              "f7": 0.0,
+              "f8": 0.0,
+              "f9": 0.0,
+              "f10": 1.0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "constraintOptionTable": {
+    "options": [
+      {
+        "offset": 4096,
+        "hashPairs": {
+          "sourceJointHash": 3302225554,
+          "targetJointHash": 71627664
+        },
+        "enable": 1
+      },
+      {
+        "offset": 4104,
+        "hashPairs": {
+          "sourceJointHash": 2634857201,
+          "targetJointHash": 71627664
+        },
+        "enable": 1
+      },
+      {
+        "offset": 4112,
+        "hashPairs": {
+          "sourceJointHash": 1078760995,
+          "targetJointHash": 2743772797
+        },
+        "enable": 1
+      },
+      {
+        "offset": 4120,
+        "hashPairs": {
+          "sourceJointHash": 2787031500,
+          "targetJointHash": 2743772797
+        },
+        "enable": 1
+      },
+      {
+        "offset": 4128,
+        "hashPairs": {
+          "sourceJointHash": 197006679,
+          "targetJointHash": 71627664
+        },
+        "enable": 1
+      },
+      {
+        "offset": 4136,
+        "hashPairs": {
+          "sourceJointHash": 780345822,
+          "targetJointHash": 2743772797
+        },
+        "enable": 1
+      },
+      {
+        "offset": 4144,
+        "hashPairs": {
+          "sourceJointHash": 3110132541,
+          "targetJointHash": 71627664
+        },
+        "enable": 1
+      },
+      {
+        "offset": 4152,
+        "hashPairs": {
+          "sourceJointHash": 3450418964,
+          "targetJointHash": 2743772797
+        },
+        "enable": 1
+      }
+    ]
+  }
+}

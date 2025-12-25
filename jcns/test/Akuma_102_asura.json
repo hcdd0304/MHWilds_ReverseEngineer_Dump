@@ -1,0 +1,527 @@
+{
+  "constraintData": [
+    {
+      "array1": [],
+      "array3": [],
+      "array8": [],
+      "constraint_type": 15,
+      "content": {
+        "array10_0x48": 0,
+        "array11_0x50": 0,
+        "array12_0x58": 0,
+        "array13_0x60": 0,
+        "array1_0x00": 0,
+        "array3_0x10": 0,
+        "array4_0x18": 0,
+        "array5_0x20": 0,
+        "array6_0x28": 0,
+        "array7_0x30": 0,
+        "array8_0x38": 0,
+        "array9_0x40": 0,
+        "drivingConstraintDataCount": 2,
+        "drivingConstraintDatasOffset": 0,
+        "drivingConstraintHashInfoCount": 2,
+        "drivingConstraintHashInfosOffset": 0,
+        "hashPairDumpOffset": 0,
+        "isVar16OffsetOrNot": 0,
+        "reserved_0x80": "b'\\x00\\x00\\x00\\x00'",
+        "reserved_0x8C": "b'\\x00\\x00\\x00\\x00'",
+        "reserved_0x93": 0,
+        "reserved_0x94": 0,
+        "reserved_0x96": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+        "reserved_0xA2": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+        "unkArray10Count": 0,
+        "unkArray1Count": 0,
+        "unkArray3Count": 0,
+        "unkArray8Count": 0,
+        "var16_0x78": 0
+      },
+      "drivingConstraintDatas": [
+        {
+          "array1": [],
+          "content": {
+            "applyAxis": 1,
+            "applyDestination": 1,
+            "count1": 0,
+            "jointHash": 71627664,
+            "jointNameOffset": 0,
+            "offset_0x00": 0,
+            "offset_0x18": 0,
+            "reserved_0x20": 3302225554,
+            "reserved_0x28": 0,
+            "reserved_0x2E": 17,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 3,
+            "reserved_0x4C": 0,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0,
+            "targetJointCount": 8,
+            "targetJointSourcingDatasOffset": 0
+          },
+          "sourceJointName": "L_Thigh",
+          "targetJointSourcingDatas": [
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 60.0,
+                "outputMin": -60.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "L_Cloth_00_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 100.0,
+                "outputMin": -100.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "L_Cloth_01_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 160.0,
+                "outputMin": -160.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "L_Cloth_02_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 170.0,
+                "outputMin": -170.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "L_Cloth_03_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 180.0,
+                "outputMin": -180.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "L_Cloth_04_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 170.0,
+                "outputMin": -170.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "L_Cloth_08_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": -140.0,
+                "outputMin": 140.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "L_Cloth_08_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 140.0,
+                "outputMin": -140.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 1
+              },
+              "jointName": "L_Cloth_08_OFFSET"
+            }
+          ]
+        },
+        {
+          "array1": [],
+          "content": {
+            "applyAxis": 1,
+            "applyDestination": 1,
+            "count1": 0,
+            "jointHash": 71627664,
+            "jointNameOffset": 0,
+            "offset_0x00": 0,
+            "offset_0x18": 0,
+            "reserved_0x20": 3302225554,
+            "reserved_0x28": 0,
+            "reserved_0x2E": 17,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 3,
+            "reserved_0x4C": 0,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0,
+            "targetJointCount": 6,
+            "targetJointSourcingDatasOffset": 0
+          },
+          "sourceJointName": "R_Thigh",
+          "targetJointSourcingDatas": [
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 60.0,
+                "outputMin": -60.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "R_Cloth_00_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 160.0,
+                "outputMin": -160.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "R_Cloth_01_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 180.0,
+                "outputMin": -180.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "R_Cloth_02_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 180.0,
+                "outputMin": -180.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "R_Cloth_03_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 170.0,
+                "outputMin": -170.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 0
+              },
+              "jointName": "R_Cloth_04_OFFSET"
+            },
+            {
+              "content": {
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "inputMin": -180.0,
+                "int1": 3,
+                "int2": 3,
+                "int4": 0,
+                "jointNameOffset": 0,
+                "outputCurrent": 0.0,
+                "outputMax": 120.0,
+                "outputMin": -120.0,
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "reserved_0x18": 1,
+                "reserved_0x1A": 2,
+                "reserved_0x1B": 0,
+                "sourceAxis": 1
+              },
+              "jointName": "R_Cloth_04_OFFSET"
+            }
+          ]
+        }
+      ],
+      "drivingConstraintHashInfos": [
+        {
+          "content": {
+            "drivingJointCount": 6,
+            "offset": 0
+          },
+          "drivingJointHash": 71627664,
+          "targetHashes": [
+            1276560929,
+            1536577034,
+            1718254174,
+            3103591730,
+            3252497019,
+            3758020516
+          ]
+        },
+        {
+          "content": {
+            "drivingJointCount": 5,
+            "offset": 0
+          },
+          "drivingJointHash": 2743772797,
+          "targetHashes": [
+            1138708761,
+            2225993085,
+            2875018507,
+            3114149308,
+            3435679380
+          ]
+        }
+      ],
+      "hashPairs": [
+        {
+          "sourceHash": 71627664,
+          "targetHash": 1276560929
+        },
+        {
+          "sourceHash": 71627664,
+          "targetHash": 1536577034
+        },
+        {
+          "sourceHash": 71627664,
+          "targetHash": 1718254174
+        },
+        {
+          "sourceHash": 71627664,
+          "targetHash": 3103591730
+        },
+        {
+          "sourceHash": 71627664,
+          "targetHash": 3252497019
+        },
+        {
+          "sourceHash": 71627664,
+          "targetHash": 3758020516
+        },
+        {
+          "sourceHash": 2743772797,
+          "targetHash": 1138708761
+        },
+        {
+          "sourceHash": 2743772797,
+          "targetHash": 2225993085
+        },
+        {
+          "sourceHash": 2743772797,
+          "targetHash": 2875018507
+        },
+        {
+          "sourceHash": 2743772797,
+          "targetHash": 3114149308
+        },
+        {
+          "sourceHash": 2743772797,
+          "targetHash": 3435679380
+        }
+      ]
+    }
+  ],
+  "constraintDataPointerArray": [
+    80
+  ],
+  "constraintTypeArray": [
+    15
+  ],
+  "header": {
+    "constraintDataPointerArrayOffset": 64,
+    "constraintTypeArrayOffset": 48,
+    "id": "b'jcns'",
+    "jcnsVer": 102,
+    "reserved_0x08": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "reserved_0x18": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "totalConstraintData": 1
+  }
+}

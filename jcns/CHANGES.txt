@@ -1,0 +1,59 @@
+SUMMARY OF CHANGES TO jcns_constraint_type_f.py
+================================================
+
+MAJOR CHANGE: Hash Lookup Table Indexing
+=========================================
+
+Previously, the code was treating int1 and reserved_0x20 as if they stored actual hash values.
+Now, they are correctly understood as INDICES into the hashLookupTable.
+
+WHAT CHANGED:
+=============
+
+1. NEW METHOD: _build_hash_lookup_table()
+   - Collects all unique bone hashes from driving constraints
+   - Builds a sorted list: hashLookupTable
+   - Creates reverse mapping: hash -> index
+   - Called FIRST, before building driving constraint data
+
+2. UPDATED: ConstraintDataFBuildContext.__init__()
+   - Now calls _build_hash_lookup_table(cdata) first
+   - This ensures hash_to_index mapping is ready before building constraint data
+
+3. UPDATED: _build_driving_constraint_data()
+   - Now calculates and stores targetHashIndex for each constraint
+   - Now calculates and stores sourceHashIndices for each source joint
+   - These indices are looked up using self.hash_to_index
+
+4. UPDATED: _pack_source_joint_sourcing_data()
+   - Now accepts int1_index parameter instead of reading from data
+   - Properly packs int1 as the hash lookup table index for the source bone
+
+5. UPDATED: _pack_driving_constraint_data()
+   - Now uses offsets["targetHashIndex"] for reserved_0x20
+   - reserved_0x20 is now the hash lookup table index for the target bone
+   - Updated docstring to reflect this
+
+6. UPDATED: write_constraint_data_f()
+   - Now passes int1_index to _pack_source_joint_sourcing_data()
+   - Now includes targetHashIndex in driving_offsets dict
+
+KEY IMPLEMENTATION DETAILS:
+===========================
+
+Hash Lookup Table Index Assignment:
+  reserved_0x20 = hashLookupTable.index(hash_of_target_bone)
+  int1 = hashLookupTable.index(hash_of_source_bone)
+
+This design is SAFE because:
+  - Hashes are pre-calculated and stored in the lookup table
+  - Indices are stable and don't depend on bone ordering
+  - Fast O(1) lookup during runtime constraint evaluation
+  - No risk of direct bone ID indexing errors
+
+TESTING:
+========
+
+The changes preserve all existing functionality while correctly implementing
+the hash lookup table index system. Both reserved_0x20 and int1 now properly
+reference the centralized hashLookupTable for bone identification.

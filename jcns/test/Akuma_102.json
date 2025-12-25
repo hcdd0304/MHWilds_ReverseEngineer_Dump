@@ -1,0 +1,308 @@
+{
+  "header": {
+    "jcnsVer": 102,
+    "id": "b'jcns'",
+    "reserved_0x08": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "constraintTypeArrayOffset": 48,
+    "reserved_0x18": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "constraintDataPointerArrayOffset": 64,
+    "totalConstraintData": 1
+  },
+  "constraintTypeArray": [
+    15
+  ],
+  "constraintDataPointerArray": [
+    80
+  ],
+  "constraintData": [
+    {
+      "content": {
+        "array1_0x00": 240,
+        "drivingConstraintDatasOffset": 240,
+        "array3_0x10": 1040,
+        "array4_0x18": 0,
+        "array5_0x20": 0,
+        "array6_0x28": 0,
+        "array7_0x30": 0,
+        "array8_0x38": 0,
+        "array9_0x40": 0,
+        "array10_0x48": 0,
+        "array11_0x50": 0,
+        "array12_0x58": 0,
+        "array13_0x60": 1040,
+        "drivingConstraintHashInfosOffset": 992,
+        "hashLookupTableOffset": 1056,
+        "var16_0x78": 0,
+        "hashLookupTableCount": 4,
+        "reserved_0x82": "b'\\x00\\x00'",
+        "unkArray1Count": 0,
+        "drivingConstraintDataCount": 4,
+        "drivingConstraintHashInfoCount": 2,
+        "unkArray3Count": 0,
+        "unkUnkCount": 0,
+        "unkUnkCount2": 0,
+        "unkArray8Count": 0,
+        "isVar16OffsetOrNot": 0,
+        "reserved_0x93": 0,
+        "reserved_0x94": 0,
+        "reserved_0x96": "b'\\x00\\x00\\x00\\x00\\x01\\x00\\x00\\x00'",
+        "unkArray10Count": 0,
+        "reserved_0xA2": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x000\\x02\\x00\\x00'"
+      },
+      "array1": [],
+      "drivingConstraintDatas": [
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 560,
+            "jointNameOffset": 944,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 0,
+            "jointHash": 4104663350,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 17,
+            "applyDestination": 0,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 1,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 3,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 632,
+                "jointHashIndexLookup": 1,
+                "int2": 0,
+                "reserved_0x18": 1,
+                "reserved_0x19": 3,
+                "sourceAxis": 2,
+                "reserved_0x1B": 0,
+                "int4": 0,
+                "inputMin": 0.0,
+                "inputCurrent": 0.0,
+                "inputMax": 90.0,
+                "outputMin": 0.0,
+                "outputCurrent": 0.0,
+                "outputMax": 14.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "L_Shoulder"
+            }
+          ],
+          "targetJointName": "L_Zyuzu_HJ"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 656,
+            "jointNameOffset": 944,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 0,
+            "jointHash": 4104663350,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 17,
+            "applyDestination": 0,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 3,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 0,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 728,
+                "jointHashIndexLookup": 1,
+                "int2": 0,
+                "reserved_0x18": 1,
+                "reserved_0x19": 3,
+                "sourceAxis": 2,
+                "reserved_0x1B": 0,
+                "int4": 0,
+                "inputMin": 0.0,
+                "inputCurrent": 0.0,
+                "inputMax": 90.0,
+                "outputMin": 0.0,
+                "outputCurrent": 0.0,
+                "outputMax": -10.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "L_Shoulder"
+            }
+          ],
+          "targetJointName": "L_Zyuzu_HJ"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 752,
+            "jointNameOffset": 968,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 2,
+            "jointHash": 2861515557,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 17,
+            "applyDestination": 0,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 3,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 824,
+                "jointHashIndexLookup": 3,
+                "int2": 0,
+                "reserved_0x18": 1,
+                "reserved_0x19": 3,
+                "sourceAxis": 2,
+                "reserved_0x1B": 0,
+                "int4": 0,
+                "inputMin": -90.0,
+                "inputCurrent": -0.0,
+                "inputMax": -0.0,
+                "outputMin": 10.0,
+                "outputCurrent": -0.0,
+                "outputMax": -0.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "R_Shoulder"
+            }
+          ],
+          "targetJointName": "R_Zyuzu_HJ"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 848,
+            "jointNameOffset": 968,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 2,
+            "jointHash": 2861515557,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 17,
+            "applyDestination": 0,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 1,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 3,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 0,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 920,
+                "jointHashIndexLookup": 3,
+                "int2": 0,
+                "reserved_0x18": 1,
+                "reserved_0x19": 3,
+                "sourceAxis": 2,
+                "reserved_0x1B": 0,
+                "int4": 0,
+                "inputMin": -90.0,
+                "inputCurrent": -0.0,
+                "inputMax": -0.0,
+                "outputMin": 14.0,
+                "outputCurrent": 0.0,
+                "outputMax": 0.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "R_Shoulder"
+            }
+          ],
+          "targetJointName": "R_Zyuzu_HJ"
+        }
+      ],
+      "array3": [],
+      "array8": [],
+      "drivingConstraintHashInfos": [
+        {
+          "content": {
+            "offset": 1024,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 4104663350,
+          "sourceHashes": [
+            1913148385
+          ]
+        },
+        {
+          "content": {
+            "offset": 1032,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 2861515557,
+          "sourceHashes": [
+            767461792
+          ]
+        }
+      ],
+      "hashLookupTable": [
+        4104663350,
+        1913148385,
+        2861515557,
+        767461792
+      ],
+      "constraint_type": 15
+    }
+  ]
+}

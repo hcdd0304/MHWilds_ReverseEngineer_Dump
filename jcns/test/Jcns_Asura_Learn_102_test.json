@@ -1,0 +1,964 @@
+{
+  "header": {
+    "jcnsVer": 102,
+    "id": "b'jcns'",
+    "reserved_0x08": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "constraintTypeArrayOffset": 48,
+    "reserved_0x18": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "constraintDataPointerArrayOffset": 56,
+    "totalConstraintData": 1
+  },
+  "constraintTypeArray": [
+    15
+  ],
+  "constraintDataPointerArray": [
+    64
+  ],
+  "constraintData": [
+    {
+      "content": {
+        "array1_0x00": 232,
+        "drivingConstraintDatasOffset": 232,
+        "array3_0x10": 3108,
+        "array4_0x18": 0,
+        "array5_0x20": 0,
+        "array6_0x28": 0,
+        "array7_0x30": 0,
+        "array8_0x38": 0,
+        "array9_0x40": 0,
+        "array10_0x48": 0,
+        "array11_0x50": 0,
+        "array12_0x58": 0,
+        "array13_0x60": 3108,
+        "drivingConstraintHashInfosOffset": 2792,
+        "hashLookupTableOffset": 3056,
+        "var16_0x78": 0,
+        "hashLookupTableCount": 13,
+        "reserved_0x82": "b'\\x00\\x00'",
+        "unkArray1Count": 0,
+        "drivingConstraintDataCount": 14,
+        "drivingConstraintHashInfoCount": 11,
+        "unkArray3Count": 1,
+        "unkUnkCount": 0,
+        "unkUnkCount2": 0,
+        "unkArray8Count": 0,
+        "isVar16OffsetOrNot": 0,
+        "reserved_0x93": 0,
+        "reserved_0x94": 0,
+        "unkArray10Count": 0,
+        "reserved_0x98": "b'\\x00\\x00'",
+        "unkArray13Count": 1,
+        "unk_0x9C": 0,
+        "unk_0x9D": 1,
+        "reserved_0xA0": 0
+      },
+      "array1": [],
+      "drivingConstraintDatas": [
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 1352,
+            "jointNameOffset": 2360,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 12,
+            "jointHash": 3758020516,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2396,
+                "jointHashIndexLookup": 0,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -60.0,
+                "outputCurrent": 0.0,
+                "outputMax": 60.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "L_Thigh"
+            }
+          ],
+          "targetJointName": "L_Cloth_00_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 1424,
+            "jointNameOffset": 2412,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 4,
+            "jointHash": 1718254174,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2396,
+                "jointHashIndexLookup": 0,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -100.0,
+                "outputCurrent": 0.0,
+                "outputMax": 100.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "L_Thigh"
+            }
+          ],
+          "targetJointName": "L_Cloth_01_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 1496,
+            "jointNameOffset": 2448,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 2,
+            "jointHash": 1276560929,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2396,
+                "jointHashIndexLookup": 0,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -160.0,
+                "outputCurrent": 0.0,
+                "outputMax": 160.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "L_Thigh"
+            }
+          ],
+          "targetJointName": "L_Cloth_02_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 1568,
+            "jointNameOffset": 2484,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 8,
+            "jointHash": 3103591730,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2396,
+                "jointHashIndexLookup": 0,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -170.0,
+                "outputCurrent": 0.0,
+                "outputMax": 170.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "L_Thigh"
+            }
+          ],
+          "targetJointName": "L_Cloth_03_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 1640,
+            "jointNameOffset": 2520,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 3,
+            "jointHash": 1536577034,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2396,
+                "jointHashIndexLookup": 0,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -180.0,
+                "outputCurrent": 0.0,
+                "outputMax": 180.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "L_Thigh"
+            }
+          ],
+          "targetJointName": "L_Cloth_04_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 1712,
+            "jointNameOffset": 2556,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 10,
+            "jointHash": 3252497019,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2396,
+                "jointHashIndexLookup": 0,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -170.0,
+                "outputCurrent": 0.0,
+                "outputMax": 170.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "L_Thigh"
+            }
+          ],
+          "targetJointName": "L_Cloth_08_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 1784,
+            "jointNameOffset": 2556,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 10,
+            "jointHash": 3252497019,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 2,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2396,
+                "jointHashIndexLookup": 0,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": 140.0,
+                "outputCurrent": 0.0,
+                "outputMax": -140.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "L_Thigh"
+            }
+          ],
+          "targetJointName": "L_Cloth_08_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 1856,
+            "jointNameOffset": 2556,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 10,
+            "jointHash": 3252497019,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 1,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2396,
+                "jointHashIndexLookup": 0,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 1,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -140.0,
+                "outputCurrent": 0.0,
+                "outputMax": 140.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "L_Thigh"
+            }
+          ],
+          "targetJointName": "L_Cloth_08_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 1928,
+            "jointNameOffset": 2592,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 7,
+            "jointHash": 2875018507,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2628,
+                "jointHashIndexLookup": 6,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -60.0,
+                "outputCurrent": 0.0,
+                "outputMax": 60.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "R_Thigh"
+            }
+          ],
+          "targetJointName": "R_Cloth_00_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 2000,
+            "jointNameOffset": 2644,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 5,
+            "jointHash": 2225993085,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2628,
+                "jointHashIndexLookup": 6,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -160.0,
+                "outputCurrent": 0.0,
+                "outputMax": 160.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "R_Thigh"
+            }
+          ],
+          "targetJointName": "R_Cloth_01_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 2072,
+            "jointNameOffset": 2680,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 1,
+            "jointHash": 1138708761,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2628,
+                "jointHashIndexLookup": 6,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -180.0,
+                "outputCurrent": 0.0,
+                "outputMax": 180.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "R_Thigh"
+            }
+          ],
+          "targetJointName": "R_Cloth_02_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 2144,
+            "jointNameOffset": 2716,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 9,
+            "jointHash": 3114149308,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2628,
+                "jointHashIndexLookup": 6,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -180.0,
+                "outputCurrent": 0.0,
+                "outputMax": 180.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "R_Thigh"
+            }
+          ],
+          "targetJointName": "R_Cloth_03_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 2216,
+            "jointNameOffset": 2752,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 11,
+            "jointHash": 3435679380,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 0,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2628,
+                "jointHashIndexLookup": 6,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 0,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -170.0,
+                "outputCurrent": 0.0,
+                "outputMax": 170.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "R_Thigh"
+            }
+          ],
+          "targetJointName": "R_Cloth_04_OFFSET"
+        },
+        {
+          "content": {
+            "offset_0x00": 0,
+            "sourceJointSourcingDatasOffset": 2288,
+            "jointNameOffset": 2752,
+            "offset_0x18": 0,
+            "jointHashLookupIndex": 11,
+            "jointHash": 3435679380,
+            "reserved_0x28": 0,
+            "count1": 0,
+            "sourceJointCount": 1,
+            "reserved_0x2E": 49,
+            "applyDestination": 1,
+            "reserved_0x30": 0,
+            "reserved_0x31": 0,
+            "reserved_0x32": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "reserved_0x3C": 1.0,
+            "reserved_0x40": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+            "applyAxis": 1,
+            "reserved_0x4A": 0,
+            "reserved_0x4B": 2,
+            "reserved_0x4C": 0,
+            "reserved_0x4D": 1,
+            "reserved_0x4E": 0,
+            "reserved_0x4F": 0
+          },
+          "array1": [],
+          "sourceJointSourcingDatas": [
+            {
+              "content": {
+                "reserved_0x00": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+                "jointNameOffset": 2628,
+                "jointHashIndexLookup": 6,
+                "int2": 0,
+                "reserved_0x18": 3,
+                "reserved_0x19": 3,
+                "sourceAxis": 1,
+                "reserved_0x1B": 1,
+                "int4": 0,
+                "inputMin": -180.0,
+                "inputCurrent": 0.0,
+                "inputMax": 180.0,
+                "outputMin": -120.0,
+                "outputCurrent": 0.0,
+                "outputMax": 120.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "f3": 0.0,
+                "f4": 1.0
+              },
+              "jointName": "R_Thigh"
+            }
+          ],
+          "targetJointName": "R_Cloth_04_OFFSET"
+        }
+      ],
+      "array3": [
+        {
+          "unk0": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        }
+      ],
+      "array8": [],
+      "drivingConstraintHashInfos": [
+        {
+          "content": {
+            "offset": 2968,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 1138708761,
+          "sourceHashes": [
+            2743772797
+          ]
+        },
+        {
+          "content": {
+            "offset": 2976,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 1276560929,
+          "sourceHashes": [
+            71627664
+          ]
+        },
+        {
+          "content": {
+            "offset": 2984,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 1536577034,
+          "sourceHashes": [
+            71627664
+          ]
+        },
+        {
+          "content": {
+            "offset": 2992,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 1718254174,
+          "sourceHashes": [
+            71627664
+          ]
+        },
+        {
+          "content": {
+            "offset": 3000,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 2225993085,
+          "sourceHashes": [
+            2743772797
+          ]
+        },
+        {
+          "content": {
+            "offset": 3008,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 2875018507,
+          "sourceHashes": [
+            2743772797
+          ]
+        },
+        {
+          "content": {
+            "offset": 3016,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 3103591730,
+          "sourceHashes": [
+            71627664
+          ]
+        },
+        {
+          "content": {
+            "offset": 3024,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 3114149308,
+          "sourceHashes": [
+            2743772797
+          ]
+        },
+        {
+          "content": {
+            "offset": 3032,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 3252497019,
+          "sourceHashes": [
+            71627664
+          ]
+        },
+        {
+          "content": {
+            "offset": 3040,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 3435679380,
+          "sourceHashes": [
+            2743772797
+          ]
+        },
+        {
+          "content": {
+            "offset": 3048,
+            "sourceHashCount": 1
+          },
+          "targetJointHash": 3758020516,
+          "sourceHashes": [
+            71627664
+          ]
+        }
+      ],
+      "hashLookupTable": [
+        71627664,
+        1138708761,
+        1276560929,
+        1536577034,
+        1718254174,
+        2225993085,
+        2743772797,
+        2875018507,
+        3103591730,
+        3114149308,
+        3252497019,
+        3435679380,
+        3758020516
+      ],
+      "constraint_type": 15
+    }
+  ]
+}
